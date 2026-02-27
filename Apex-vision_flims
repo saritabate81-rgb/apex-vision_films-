@@ -1,0 +1,97 @@
+export default function ApexVisionFilmsWebsite() { return ( <div className="min-h-screen bg-black text-white font-sans"> {/* Navbar */} <nav className="flex justify-between items-center px-8 py-5 border-b border-gray-800"> <h1 className="text-2xl font-bold tracking-wide">Apex Vision Films</h1> <a
+href="https://wa.me/919999999999"
+className="px-5 py-2 bg-white text-black rounded-2xl font-semibold shadow"
+> Book Now </a> </nav>
+
+{/* Hero Section */}
+  <section className="text-center py-24 px-6">
+    <h2 className="text-5xl font-bold mb-6">Cinematic Stories. Powerful Visuals.</h2>
+    <p className="text-gray-300 mb-8 max-w-2xl mx-auto">
+      Professional Reel Shoots, Business Promotions and Creative Video Editing
+      by Sumit, Soham & Omkar.
+    </p>
+    <a
+      href="https://wa.me/919999999999"
+      className="px-8 py-3 rounded-2xl bg-white text-black font-semibold shadow-lg"
+    >
+      WhatsApp Booking
+    </a>
+  </section>
+
+  {/* About */}
+  <section className="max-w-6xl mx-auto px-6 py-16 grid md:grid-cols-2 gap-10">
+    <div>
+      <h3 className="text-3xl font-semibold mb-4">About Us</h3>
+      <p className="text-gray-300 leading-relaxed">
+        Apex Vision Films is a creative video production team delivering
+        cinematic reels, brand promotions and social media content for
+        businesses, cafes, gyms and events.
+      </p>
+    </div>
+    <div className="bg-gray-900 rounded-2xl p-6 shadow-lg">
+      <h4 className="text-xl font-semibold mb-3">Our Team</h4>
+      <ul className="space-y-2 text-gray-300">
+        <li>Sumit — Cinematic Shooter</li>
+        <li>Soham — Video Editor</li>
+        <li>Omkar — Marketing & Clients</li>
+      </ul>
+    </div>
+  </section>
+
+  {/* Services */}
+  <section className="bg-gray-950 py-16 px-6">
+    <h3 className="text-3xl font-semibold text-center mb-10">Our Services</h3>
+    <div className="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+      {[
+        "Instagram Reel Shoots",
+        "Food & Cafe Cinematics",
+        "Gym & Salon Promotions",
+        "Real Estate Walkthrough Videos",
+        "Event Coverage",
+        "Professional Video Editing",
+      ].map((service) => (
+        <div
+          key={service}
+          className="bg-gray-900 p-6 rounded-2xl shadow-lg hover:scale-105 transition"
+        >
+          <p className="font-medium">{service}</p>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  {/* Portfolio */}
+  <section className="py-16 px-6 text-center">
+    <h3 className="text-3xl font-semibold mb-10">Portfolio</h3>
+    <div className="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+      {[1, 2, 3].map((item) => (
+        <div
+          key={item}
+          className="bg-gray-900 rounded-2xl h-48 flex items-center justify-center text-gray-400"
+        >
+          Video Sample {item}
+        </div>
+      ))}
+    </div>
+  </section>
+
+  {/* Contact */}
+  <section className="bg-gray-950 py-16 px-6 text-center">
+    <h3 className="text-3xl font-semibold mb-6">Contact Us</h3>
+    <p className="text-gray-300">Phone / WhatsApp : +91 99999 99999</p>
+    <p className="text-gray-300 mb-6">Instagram : @apexvisionfilms</p>
+    <a
+      href="https://wa.me/919999999999"
+      className="px-8 py-3 rounded-2xl bg-white text-black font-semibold shadow-lg"
+    >
+      Message on WhatsApp
+    </a>
+  </section>
+
+  {/* Footer */}
+  <footer className="text-center text-gray-500 py-6 border-t border-gray-800">
+    © {new Date().getFullYear()} Apex Vision Films. All Rights Reserved.
+  </footer>
+</div>
+
+); }
